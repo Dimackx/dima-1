@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glass Login</title>
+  <link rel="stylesheet" href="project-1.css">
+</head>
+<body>
+
+  <!-- Connexion -->
+  <div class="glass-container" id="login-container">
+    <h2>Connexion</h2>
+    <form id="login-form">
+      <div class="input-group">
+        <input type="text" id="login-username" required>
+        <label>Nom d'utilisateur</label>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="login-password" required>
+        <label>Mot de passe</label>
+      </div>
+
+      <div class="remember-forgot">
+        <label><input type="checkbox"> Se souvenir de moi</label>
+        <a href="#" id="forgot-link">Mot de passe oublié ?</a>
+      </div>
+
+      <button type="submit" class="login-btn">Se connecter</button>
+
+      <div class="register-link">
+        <p>Pas de compte ? <a href="#" id="show-register">S’inscrire</a></p>
+      </div>
+    </form>
+  </div>
+
+  <!-- Inscription -->
+  <div class="glass-container" id="register-container" style="display: none;">
+    <h2>Inscription</h2>
+    <form id="register-form">
+      <div class="input-group">
+        <input type="text" id="register-username" required>
+        <label>Nom d'utilisateur</label>
+      </div>
+
+      <div class="input-group">
+        <input type="email" id="register-email" required>
+        <label>Email</label>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="register-password" required>
+        <label>Mot de passe</label>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="register-confirm" required>
+        <label>Confirmer le mot de passe</label>
+      </div>
+
+      <button type="submit" class="login-btn">Créer un compte</button>
+
+      <div class="register-link">
+        <p>Déjà inscrit ? <a href="#" id="show-login">Se connecter</a></p>
+      </div>
+    </form>
+  </div>
+
+  <!-- Mot de passe oublié -->
+  <div class="glass-container" id="forgot-container" style="display: none;">
+    <h2>Réinitialiser le mot de passe</h2>
+    <form id="forgot-form">
+      <div class="input-group">
+        <input type="text" id="forgot-username" required>
+        <label>Nom d'utilisateur</label>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="forgot-new-password" required>
+        <label>Nouveau mot de passe</label>
+      </div>
+
+      <button type="submit" class="login-btn">Changer le mot de passe</button>
+      <div class="register-link">
+        <p><a href="#" id="back-login">Retour</a></p>
+      </div>
+    </form>
+  </div>
+
+  <script src="project-1.js"></script>
+</body>
+</html>
